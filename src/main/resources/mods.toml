@@ -1,0 +1,33 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="tacz_cosmetic_addon"
+version="${file.jarVersion}"
+displayName="TaCZ Cosmetic Addon"
+description='''
+Client-only cosmetic movement camera effects: subtle running sway and jump/landing feedback.
+Does not alter weapon behavior, aiming, firing, or ballistics.
+'''
+
+[[dependencies.tacz_cosmetic_addon]]
+modId="forge"
+mandatory=true
+versionRange="[47.4.23,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.tacz_cosmetic_addon]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.20.1,1.20.2)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.tacz_cosmetic_addon]]
+modId="tacz"
+mandatory=true
+versionRange="[1.2.0,)"
+ordering="AFTER"
+side="CLIENT"
